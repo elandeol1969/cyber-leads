@@ -22,6 +22,7 @@ Aplicação web desenvolvida com Java e Spring Boot para divulgar os serviços d
 - JDBC
 - Maven
 - HTML, CSS e JavaScript
+- Docker (empacotado em Dockerfile)
 
 ## Conceitos trabalhados
 
