@@ -112,7 +112,8 @@
                 <p th:if="${erro}" th:text="${erro}" class="form-error" id="form-error" role="alert" tabindex="-1"></p>
                 <form th:action="@{/agendamento}" action="/agendamento" method="post" id="booking-form">
                     <label for="nome">Nome</label>
-                    <input id="nome" name="nome" type="text" th:value="${nome}" placeholder="Ex: Jorge Amado" autocomplete="name" maxlength="100" required>
+                    <input id="nome" name="nome" type="text" th:value="${nome}" placeholder="Ex: Jorge Amado" autocomplete="name" minlength="3" maxlength="100" aria-describedby="nome-ajuda" required>
+                    <small id="nome-ajuda">Informe pelo menos 3 caracteres, sem contar espaços no início ou no fim.</small>
                     <label for="email">Email</label>
                     <input id="email" name="email" type="email" th:value="${email}" placeholder="jorge@mado.com" autocomplete="email" maxlength="254" required>
                     <label for="telefone">Telefone</label>

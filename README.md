@@ -7,6 +7,7 @@ Aplicação web desenvolvida com Java e Spring Boot para divulgar os serviços d
 - Apresentação da barbearia, serviços, equipe e horários de atendimento.
 - Formulário de solicitação de agendamento.
 - Validação dos dados informados no servidor.
+- Nome com pelo menos 3 caracteres, desconsiderando espaços no início e no fim.
 - Confirmação após o cadastro da solicitação.
 - Painel com a lista de leads cadastrados.
 - Filtro dos leads por data inicial e data final.

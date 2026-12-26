@@ -51,7 +51,13 @@ public class PaginaController {
     assunto = assunto.trim();
     mensagem = mensagem.trim();
 
-    if (nome.isEmpty() || nome.length() > 100
+    if (nome.length() < 3) {
+      return erroFormulario(nome, email, telefone, assunto, mensagem,
+          "O nome deve ter pelo menos 3 caracteres, sem contar espaços no início ou no fim.",
+          HttpStatus.BAD_REQUEST);
+    }
+
+    if (nome.length() > 100
         || email.length() > 254 || !email.matches("^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$")
         || telefone.length() > 25 || !telefone.matches("^[+()0-9\\s-]+$")
         || telefone.replaceAll("\\D", "").length() < 10) {

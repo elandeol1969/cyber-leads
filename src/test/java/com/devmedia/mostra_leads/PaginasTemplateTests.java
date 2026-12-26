@@ -29,6 +29,8 @@ class PaginasTemplateTests {
     assertTrue(html.contains("value=\"Corte &amp; barba\""));
     assertTrue(html.contains(">Olá &amp; obrigado\nAté breve</textarea>"));
     assertTrue(html.contains("name=\"assunto\" type=\"text\""));
+    assertTrue(html.contains("minlength=\"3\""));
+    assertTrue(html.contains("aria-describedby=\"nome-ajuda\""));
     assertTrue(html.contains("<textarea id=\"mensagem\" name=\"mensagem\" rows=\"1\" maxlength=\"256\""));
     assertTrue(html.contains("maxlength=\"48\""));
     assertTrue(html.contains("maxlength=\"256\""));

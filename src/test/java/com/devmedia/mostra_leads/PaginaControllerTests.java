@@ -63,6 +63,20 @@ class PaginaControllerTests {
   }
 
   @Test
+  void rejeitaNomeComMenosDeTresCaracteresAposRemoverEspacos() throws Exception {
+    for (String nome : new String[] {"", "A", "Ab", "  Ab  "}) {
+      mvc.perform(post("/agendamento").param("nome", nome)
+              .param("email", "ana@example.com").param("telefone", "21999999999"))
+          .andExpect(status().isBadRequest())
+          .andExpect(view().name("index"))
+          .andExpect(model().attribute("nome", nome.trim()))
+          .andExpect(model().attribute("erro",
+              "O nome deve ter pelo menos 3 caracteres, sem contar espaços no início ou no fim."));
+    }
+    verifyNoInteractions(repositorio);
+  }
+
+  @Test
   void exibeErroEConservaDadosQuandoBancoFalha() throws Exception {
     doThrow(new IllegalStateException("falha")).when(repositorio)
         .cadastraLead("Ana", "ana@example.com", "21999999999", "Horário", "Olá!");
