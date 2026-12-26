@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitação recebida | Cyber Blade</title>
+    <link rel="icon" type="image/svg+xml" th:href="@{/imagens/favicon.svg}" href="/imagens/favicon.svg">
+    <link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css">
+</head>
+<body class="success-page">
+    <main class="success-card">
+        <div class="success-heading">
+            <span class="success-icon" aria-hidden="true">✓</span>
+            <span class="success-tag">Agendamento</span>
+        </div>
+        <h1>Solicitação recebida!</h1>
+        <p>Obrigado por escolher a <strong>Barbearia Cyber Blade.</strong> Recebemos seus dados com sucesso e nossa equipe entrará em contato em breve para confirmar o melhor horário para o seu atendimento.</p>
+        <a class="button" th:href="@{/}" href="/">Voltar para a home</a>
+    </main>
+</body>
+</html>
